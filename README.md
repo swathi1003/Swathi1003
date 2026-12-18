@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi, I'm Swathi! 👋
 
-<!--
-**swathi1003/Swathi1003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I'm an aspiring Software Developer interested in Web Development, Python, and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Flask
+
+🤖 Areas of Interest
+
+- Web Development
+- Artificial Intelligence & Machine Learning
+- Deep Learning
+- Data Science
+
+🏆 Certifications & Training
+
+- Advanced Course on Emerging Technologies – Code Unnati Program (2025–2026)
+- SAP Analytics Cloud
+- ABAP on BTP
+- AI/ML and Deep Learning
+
+🚀 Goals
+
+- Build practical projects.
+- Improve my programming skills.
+- Learn new technologies.
+- Gain experience through internships.
+
+📫 Connect With Me
+
+- GitHub: https://github.com/Swathi1003
+- 
